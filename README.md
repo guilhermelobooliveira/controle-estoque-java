@@ -39,6 +39,10 @@ O menu oferece: `1` cadastrar; `2` listar; `3` entrada; `4` saída; `5` busca; `
 
 ### Exemplo de uso
 
+A imagem abaixo mostra trechos de uma execução local real do programa em terminal (CLI), com dados inventados. Os menus repetidos foram omitidos para facilitar a leitura; não é uma interface gráfica.
+
+![Exemplo de execução do Controle de Estoque Java em terminal, com dados de demonstração inventados](docs/exemplo-execucao.svg)
+
 ```text
 Escolha: 1
 Código (letras/números, . _ -): ITEM-01
